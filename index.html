@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#28203b">
+<title>إخواتي.. أحلى نعمة في حياتي ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#51405c,#171522 72%);font-family:Tahoma,Arial,sans-serif;color:#fff;padding:22px 14px;overflow-x:hidden}.wrap{max-width:620px;margin:auto;text-align:center}.hero,.panel{border-radius:25px;padding:25px 18px;margin:14px 0;background:linear-gradient(145deg,#28203b,#49304d,#24243b);box-shadow:0 15px 45px #0005;border:1px solid #ffffff20}.panel{background:#ffffff0d;backdrop-filter:blur(8px)}.gold{color:#f5d68b}.topemoji{font-size:38px;margin-bottom:12px}.title{font-size:clamp(27px,7vw,38px);line-height:1.5;margin:12px 0;font-weight:900}.lead{line-height:2;color:#f6edf8}.year{font-size:25px;color:#f5d68b;margin-top:18px}.subtitle{font-size:21px;margin:0 0 12px}.small{opacity:.75;font-size:14px;line-height:1.9}.choices{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:18px}.btn{border:1px solid #ffffff25;background:#ffffff12;color:white;border-radius:15px;padding:14px 12px;min-height:52px;font-size:16px;font-weight:bold;cursor:pointer;transition:.2s}.btn:active{transform:scale(.97)}.btn.goldbtn{background:linear-gradient(135deg,#f5d68b,#d6ad5d);color:#34243b;border:0}.wide{grid-column:1/-1}.page{display:none}.page.active{display:block;animation:appear .45s ease}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.message{white-space:pre-line;line-height:2.2;font-size:17px}.icon{font-size:42px;margin-bottom:8px}.footer{font-size:12px;opacity:.6;margin:22px 0}.float{position:fixed;top:-30px;pointer-events:none;z-index:5;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}@media(max-width:360px){.choices{grid-template-columns:1fr}.wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section id="home" class="page active">
+ <div class="hero">
+  <div class="topemoji">🎆 <span>❤️</span> 🎆</div>
+  <div class="gold">هدية من القلب بمناسبة السنة الجديدة</div>
+  <h1 class="title">إخواتي.. أحلى نعمة في حياتي</h1>
+  <p class="lead">سنة جديدة بتبدأ، وأجمل حاجة فيها إنكم موجودين في حياتي.. ربنا يديم ضحكتكم ولمتنا وما يحرمنيش منكم أبدًا 🥹❤️</p>
+  <div class="year">✨ 2027 ✨</div>
+ </div>
+ <div class="panel">
+  <h2 class="subtitle">🎁 عندي ليكم رسالة من قلبي</h2>
+  <p class="small">اختاروا الرسالة اللي تحبوا تفتحوها، وكل رسالة فيها كلام ليكم.</p>
+  <div class="choices">
+   <button class="btn" data-message="bro">💙 إخواتي الولاد</button>
+   <button class="btn" data-message="sis">💕 إخواتي البنات</button>
+   <button class="btn wide" data-message="all">❤️ لكل إخواتي مع بعض</button>
+  </div>
+ </div>
+ <button class="btn goldbtn wide" id="surprise">🎉 افتحوا المفاجأة</button>
+</section>
+<section id="message" class="page panel">
+ <div class="icon" id="msgIcon">❤️</div><h2 class="subtitle" id="msgTitle"></h2>
+ <p class="message" id="msgText"></p>
+ <button class="btn goldbtn wide" id="back">↩ رجوع للهدية</button>
+</section>
+<section id="party" class="page hero">
+ <div class="topemoji">🎊🥳🎆</div>
+ <h2 class="title">كل سنة وإنتوا معايا ❤️</h2>
+ <p class="message">يا رب السنة الجديدة تكون سنة خير وفرحة ونجاح عليكم كلكم. يا رب ما نشوفش في بعض غير كل حاجة حلوة، ونفضل دايمًا سند لبعض، وتفضل ضحكتنا مالية بيتنا، ولمتنا أحلى من أي حاجة في الدنيا.\n\nمهما الأيام تتغير، ومهما كل واحد فينا ينشغل بحياته، تفضلوا أغلى ناس عندي وأجمل نعمة ربنا رزقني بيها. بحبكم يا أحلى إخوات في الدنيا! 🥹❤️</p>
+ <div class="year">أهلي.. عزوتي.. وسندي ❤️</div>
+ <button class="btn goldbtn wide" id="partyBack">رجوع</button>
+</section>
+<div class="footer">صُنعت بكل الحب لإخواتي ❤️ | سنة سعيدة عليكم جميعًا</div>
+</main>
+<script>
+const pages=['home','message','party'];
+function show(id){pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===id));}
+const messages={
+bro:['💙','لإخواتي الولاد','كل سنة وإنتوا طيبين يا رجالة البيت وسندي وعزوتي ❤️\nعايز أقولكم إن وجودكم في حياتي نعمة كبيرة، وإن مهما حصل هتفضلوا إخواتي وأغلى ناس عندي. ربنا يوفقكم ويحققلكم كل اللي بتحلموا بيه، ويبعد عنكم أي زعل أو تعب. يا رب أشوفكم دايمًا ناجحين ومبسوطين، ونفضل ضهر لبعض في كل وقت. سنة جديدة مليانة خير ونجاح يا أحلى إخوات 💙'],
+sis:['💕','لأخواتي البنات','كل سنة وإنتوا أجمل بنات وأحلى نعمة في حياتي 🥹💕\nربنا يخليكم ليا وما يحرمنيش من ضحكتكم ووجودكم الحلو. أتمنى السنة الجديدة تكون مليانة فرحة وراحة بال ونجاح، وكل أمنية في قلبكم ربنا يحققهالكم. مهما كبرتوا ومهما الأيام خدتنا، هتفضلوا غاليين عندي أوي، وربنا يديم المحبة واللمة الحلوة بينا. بحبكم يا أحلى أخوات 💗'],
+all:['❤️','لأغلى إخوات في الدنيا','يمكن مش بقول الكلام ده كل يوم، بس إنتوا من أجمل الحاجات اللي ربنا رزقني بيها. إنتوا الضحكة وقت الزعل، والسند وقت التعب، واللمة اللي ملهاش بديل.\nكل سنة وإحنا مع بعض، وكل سنة وبيتنا مليان حب وضحك وذكريات حلوة. سامحوني لو في يوم قصّرت أو زعلت حد فيكم من غير قصد. نفسي أشوف كل واحد فيكم محقق اللي بيتمناه، وربنا يبعد عننا أي خلاف أو زعل.\nإنتوا مش مجرد إخوات.. إنتوا حتة من قلبي. ربنا يديمكم نعمة في حياتي العمر كله. ❤️🥹']
+};
+document.querySelectorAll('[data-message]').forEach(b=>b.addEventListener('click',()=>{const m=messages[b.dataset.message];document.getElementById('msgIcon').textContent=m[0];document.getElementById('msgTitle').textContent=m[1];document.getElementById('msgText').textContent=m[2];show('message')}));
+document.getElementById('back').addEventListener('click',()=>show('home'));
+document.getElementById('surprise').addEventListener('click',()=>show('party'));
+document.getElementById('partyBack').addEventListener('click',()=>show('home'));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{const e=document.createElement('span');e.className='float';e.textContent=['✨','🎊','❤️','⭐','🎉'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(15+Math.random()*17)+'px';e.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),8500)},450)}
+</script>
+</body></html>
